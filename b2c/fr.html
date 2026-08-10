@@ -92,6 +92,11 @@
 .founder-photo img{width:100%;border-radius:var(--r-lg);display:block;box-shadow:0 12px 32px rgba(43,36,32,.14);}
 .founder-photo-placeholder{width:100%;aspect-ratio:4/5;border-radius:var(--r-lg);display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--primary) 0%,var(--primary-soft) 100%);box-shadow:0 12px 32px rgba(43,36,32,.14);}
 .founder-photo-placeholder span{font-family:'Frank Ruhl Libre',serif;font-size:4.2rem;font-weight:700;letter-spacing:2px;color:var(--gold);}
+.section-segments{background:var(--surface);border-bottom:1px solid var(--border);padding:72px 0;}.segments-header{text-align:center;max-width:640px;margin:0 auto 44px;}.segments-header h2{font-size:clamp(1.6rem,2.6vw,2.2rem);margin-top:10px;}.segments-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;}.segment-card{background:var(--bg);padding:36px 30px;transition:background .25s;}.segment-card:hover{background:var(--surface-2);}.segment-icon{font-size:1.8rem;margin-bottom:14px;display:block;}.segment-card h3{font-size:1.05rem;color:var(--primary);margin-bottom:10px;}.segment-card p{font-size:.87rem;color:var(--text);line-height:1.65;margin-bottom:16px;}.segment-link{font-size:.83rem;font-weight:700;color:var(--gold);}.segment-link:hover{color:var(--gold-l);}@media(max-width:900px){.segments-grid{grid-template-columns:1fr;}}
+
+.form-consent{font-size:.76rem;color:var(--muted);line-height:1.6;padding:14px 22px 18px;}
+.form-consent a{color:var(--gold);}
+
 .founder-text h2{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:18px;color:var(--primary);}
 .founder-text p{font-size:1rem;color:var(--text);line-height:1.8;margin-bottom:16px;}
 @media(max-width:800px){.founder-grid{grid-template-columns:1fr;}}
@@ -190,6 +195,36 @@
 </div>
 
 <!-- ━━━ CONSTAT ━━━ -->
+<!-- ─── TROIS PROFILS ─── -->
+<section class="section-segments" id="profils">
+  <div class="container">
+    <div class="segments-header">
+      <span class="section-label">Trois profils, une seule adresse</span>
+      <h2>Où que vous en soyez, il y a un chemin pour vous.</h2>
+    </div>
+    <div class="segments-grid">
+      <div class="segment-card">
+        <span class="segment-icon">🌍</span>
+        <h3>Vous achetez depuis l'étranger</h3>
+        <p>Accompagnement complet à distance : procuration, financement non-résident, fiscalité mas rechisha expliquée simplement.</p>
+        <a href="#candidature" class="segment-link">Commencer mon dossier →</a>
+      </div>
+      <div class="segment-card">
+        <span class="segment-icon">🏠</span>
+        <h3>Vous êtes déjà en Israël</h3>
+        <p>Accès direct aux préventes de votre région, sans affronter seul les conditions standards d'un promoteur.</p>
+        <a href="#candidature" class="segment-link">Découvrir les cohortes →</a>
+      </div>
+      <div class="segment-card">
+        <span class="segment-icon">🤝</span>
+        <h3>Vous êtes promoteur ou agent</h3>
+        <p>Nous vous apportons un groupe d'acheteurs qualifiés et financés, prêts à signer. Commission à la transaction uniquement.</p>
+        <a href="mailto:arick26@gmail.com" class="segment-link">Devenir partenaire →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section-constat" id="concept">
   <div class="container">
     <div class="constat-inner">
@@ -419,6 +454,7 @@
           marginwidth="0"
           title="Dossier de candidature Generation Estate">
         </iframe>
+        <p class="form-consent">En soumettant ce formulaire, vous acceptez nos <a href="/cgv.html">CGU</a> et notre <a href="/confidentialite.html">politique de confidentialité</a>. Vos données sont utilisées uniquement pour traiter votre dossier.</p>
       </div>
     </div>
   </div>
@@ -558,6 +594,7 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 Generation Estate · Tous droits réservés · Eli, Israël</span>
+      <span><a href="/cgv.html">CGU</a> · <a href="/confidentialite.html">Confidentialité</a></span>
       <span>
         <a href="/">EN</a> ·
         <a href="/he.html">עברית</a> ·

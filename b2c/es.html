@@ -213,6 +213,11 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
 .founder-photo img{width:100%;border-radius:var(--r-lg);display:block;box-shadow:0 12px 32px rgba(43,36,32,.14);}
 .founder-photo-placeholder{width:100%;aspect-ratio:4/5;border-radius:var(--r-lg);display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--primary) 0%,var(--primary-soft) 100%);box-shadow:0 12px 32px rgba(43,36,32,.14);}
 .founder-photo-placeholder span{font-family:'Frank Ruhl Libre',serif;font-size:4.2rem;font-weight:700;letter-spacing:2px;color:var(--gold);}
+.section-segments{background:var(--surface);border-bottom:1px solid var(--border);padding:72px 0;}.segments-header{text-align:center;max-width:640px;margin:0 auto 44px;}.segments-header h2{font-size:clamp(1.6rem,2.6vw,2.2rem);margin-top:10px;}.segments-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;}.segment-card{background:var(--bg);padding:36px 30px;transition:background .25s;}.segment-card:hover{background:var(--surface-2);}.segment-icon{font-size:1.8rem;margin-bottom:14px;display:block;}.segment-card h3{font-size:1.05rem;color:var(--primary);margin-bottom:10px;}.segment-card p{font-size:.87rem;color:var(--text);line-height:1.65;margin-bottom:16px;}.segment-link{font-size:.83rem;font-weight:700;color:var(--gold);}.segment-link:hover{color:var(--gold-l);}@media(max-width:900px){.segments-grid{grid-template-columns:1fr;}}
+
+.form-consent{font-size:.76rem;color:var(--muted);line-height:1.6;padding:14px 22px 18px;}
+.form-consent a{color:var(--gold);}
+
 .founder-text h2{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:18px;color:var(--primary);}
 .founder-text p{font-size:1rem;color:var(--text);line-height:1.8;margin-bottom:16px;}
 @media(max-width:800px){.founder-grid{grid-template-columns:1fr;}}
@@ -230,7 +235,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
   <div class="nav-right">
     <div class="lang-switcher">
       <a href="/">FR</a>
-      <a href="en.html">EN</a>
+      <a href="/">EN</a>
       <a href="he.html">עב</a>
       <a href="ru.html">RU</a>
       <a href="es.html" class="active">ES</a>
@@ -245,7 +250,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
   <a href="#developers" onclick="closeMobile()">Promotores</a>
   <a href="#application" onclick="closeMobile()">Solicitar ahora →</a>
   <div class="mobile-lang">
-    <a href="/">FR</a><a href="en.html">EN</a><a href="he.html">עב</a><a href="ru.html">RU</a><a href="es.html" style="color:var(--gold)">ES</a>
+    <a href="/">FR</a><a href="/">EN</a><a href="he.html">עב</a><a href="ru.html">RU</a><a href="es.html" style="color:var(--gold)">ES</a>
   </div>
 </div>
 
@@ -278,6 +283,36 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
   <span class="alert-dot"></span>
   <strong>PRÓXIMAS COHORTES:</strong>&nbsp; Jerusalén · Hadera · Tel Aviv — <strong>Listas de espera abiertas</strong> · Postule para conocer las condiciones
 </div>
+
+<!-- ─── TRES PERFILES ─── -->
+<section class="section-segments" id="profiles">
+  <div class="container">
+    <div class="segments-header">
+      <span class="section-label">Tres perfiles, una sola dirección</span>
+      <h2>Donde sea que se encuentre, hay un camino para usted.</h2>
+    </div>
+    <div class="segments-grid">
+      <div class="segment-card">
+        <span class="segment-icon">🌍</span>
+        <h3>Compra desde el extranjero</h3>
+        <p>Acompañamiento completo a distancia: poder notarial, financiación para no residentes, explicación sencilla del impuesto mas rechisha.</p>
+        <a href="#application" class="segment-link">Iniciar mi solicitud →</a>
+      </div>
+      <div class="segment-card">
+        <span class="segment-icon">🏠</span>
+        <h3>Ya vive en Israel</h3>
+        <p>Acceso directo a preventas en su región, sin enfrentarse solo a las condiciones estándar de un promotor.</p>
+        <a href="#application" class="segment-link">Descubrir las cohortes →</a>
+      </div>
+      <div class="segment-card">
+        <span class="segment-icon">🤝</span>
+        <h3>Es promotor o agente</h3>
+        <p>Le traemos un grupo de compradores calificados y financiados, listos para firmar. Comisión solo sobre la transacción.</p>
+        <a href="mailto:arick26@gmail.com" class="segment-link">Ser socio →</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="section-constat" id="concept">
   <div class="container">
@@ -429,6 +464,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
           <span class="fr">Jerusalén · Hadera · <strong>Tel Aviv</strong></span>
         </div>
         <iframe class="tally-frame" data-tally-src="https://tally.so/embed/rjRKrL?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="600" frameborder="0" marginheight="0" marginwidth="0" title="Solicitud Generation Estate"></iframe>
+<p class="form-consent">Al enviar este formulario, usted acepta nuestros <a href="/cgv.html">Términos</a> y nuestra <a href="/confidentialite.html">Política de Privacidad</a>. Sus datos se utilizan únicamente para procesar su solicitud.</p>
       </div>
     </div>
   </div>
@@ -485,7 +521,8 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
     </div>
     <div class="footer-bottom">
       <span>© 2026 Generation Estate · Todos los derechos reservados · Eli, Israel</span>
-      <span><a href="/">FR</a> · <a href="en.html">EN</a> · <a href="he.html">עברית</a> · <a href="ru.html">RU</a></span>
+      <span><a href="/cgv.html">Términos</a> · <a href="/confidentialite.html">Privacidad</a></span>
+      <span><a href="/">FR</a> · <a href="/">EN</a> · <a href="he.html">עברית</a> · <a href="ru.html">RU</a></span>
     </div>
   </div>
 </footer>
