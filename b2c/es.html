@@ -104,7 +104,7 @@ nav.scrolled{background:rgba(43,36,32,.96);backdrop-filter:blur(16px);border-bot
 .vip-header p{font-size:1rem;color:var(--text);line-height:1.75;}
 .vip-quote{background:rgba(169,129,47,.06);border-left:3px solid var(--gold);border-radius:0 var(--r) var(--r) 0;padding:24px 28px;font-size:1rem;color:var(--primary);line-height:1.7;font-style:italic;}
 .vip-quote cite{display:block;margin-top:10px;font-size:.82rem;color:var(--gold);font-style:normal;font-weight:600;}
-.vip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;}
+.vip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;}
 .vip-card{background:var(--surface);padding:32px 26px;transition:background .3s;}
 .vip-card:hover{background:var(--surface-2);}
 .vip-icon{font-size:1.8rem;margin-bottom:14px;display:block;}
@@ -183,7 +183,7 @@ nav.scrolled{background:rgba(43,36,32,.96);backdrop-filter:blur(16px);border-bot
 .proof-author span{font-size:.78rem;color:var(--muted);}
 footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:64px 0 28px;}
 .footer-legal{background:var(--surface);border-radius:var(--r-lg);border:1px solid var(--border);padding:28px 32px;margin-bottom:48px;}
-.footer-legal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.footer-legal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;}
 .legal-item h5{font-size:.68rem;letter-spacing:1.5px;color:var(--gold);margin-bottom:8px;font-weight:700;}
 .legal-item p{font-size:.8rem;color:var(--muted);line-height:1.65;}
 .footer-main{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:44px;}
@@ -358,6 +358,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
       <div class="vip-card fade-in d1"><span class="vip-icon">💳</span><h3>20/80 · Sin MADAD</h3><p>Firme con 20% en la firma, 80% en la entrega. Sin indexación de costes de construcción. Lo que el mercado ya no consigue — nosotros lo conseguimos.</p></div>
       <div class="vip-card fade-in d2"><span class="vip-icon">📈</span><h3>Venta Durante la Construcción</h3><p>Sus derechos sobre la propiedad son transferibles durante la construcción. Capture un beneficio antes de la entrega — sin esperar las llaves.</p></div>
       <div class="vip-card fade-in d3"><span class="vip-icon">⚡</span><h3>Ventajas Negociadas</span></h3><p>Lo que hemos obtenido, usted no lo conseguirá solo. El volumen del grupo crea una palanca que ningún comprador individual puede replicar.</p></div>
+      <div class="vip-card fade-in d3"><span class="vip-icon">🤖</span><h3>Optimización con IA</h3><p>Nuestros módulos de inteligencia artificial cruzan continuamente presupuestos, calendarios de promotores y perfiles de candidatos para componer el grupo de compra óptimo: el proyecto correcto, al precio correcto, para el comprador correcto.</p></div>
     </div>
     <div class="vip-cta-row">
       <a href="#application" class="btn btn-gold fade-in">Solicitar mi acceso →</a>
@@ -509,6 +510,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
     <div class="footer-legal fade-in">
       <div class="footer-legal-grid">
         <div class="legal-item"><h5>Segregación de Fondos</h5><p>Ningún fondo es recaudado directamente por nuestra entidad. Todos los flujos financieros pasan exclusivamente por las cuentas de depósito en garantía legales (חברת נאמנות) de los proyectos inmobiliarios, conforme a la ley israelí.</p></div>
+        <div class="legal-item"><h5>Garantía Bancaria y Ley de Venta</h5><p>Cada promotor es seleccionado junto a su banco acompañante. Cada transacción se rige por el marco estricto de la Ley de venta israelí (חוק המכר (דירות), 1973): garantía bancaria obligatoria, cuenta de depósito en garantía dedicada — cualquier disputa potencial está regulada por ley antes incluso de la firma.</p></div>
         <div class="legal-item"><h5>KYC y Privacidad</h5><p>Sus datos están sujetos al secreto profesional. Según las normativas internacionales AML/KYC, un riguroso proceso de verificación es obligatorio antes de cualquier presentación a un promotor.</p></div>
         <div class="legal-item"><h5>Contacto e Información Legal</h5><p>Arick Kadoche — Agente inmobiliario licenciado (n.º 3234648) y Contratista de construcción registrado (n.º 42336).<br>Sede: Eli, Israel<br>Reservado para inversores cualificados.<br><a href="mailto:arick26@gmail.com" style="color:var(--gold)">arick26@gmail.com</a></p></div>
       </div>

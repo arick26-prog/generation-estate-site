@@ -104,7 +104,7 @@ nav.scrolled{background:rgba(43,36,32,.96);backdrop-filter:blur(16px);border-bot
 .vip-header p{font-size:1rem;color:var(--text);line-height:1.75;}
 .vip-quote{background:rgba(169,129,47,.06);border-right:3px solid var(--gold);border-left:none;border-radius:var(--r) 0 0 var(--r);padding:24px 28px;font-size:1rem;color:var(--primary);line-height:1.7;font-style:italic;}
 .vip-quote cite{display:block;margin-top:10px;font-size:.82rem;color:var(--gold);font-style:normal;font-weight:600;}
-.vip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;}
+.vip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;}
 .vip-card{background:var(--surface);padding:32px 26px;transition:background .3s;}
 .vip-card:hover{background:var(--surface-2);}
 .vip-icon{font-size:1.8rem;margin-bottom:14px;display:block;}
@@ -183,7 +183,7 @@ nav.scrolled{background:rgba(43,36,32,.96);backdrop-filter:blur(16px);border-bot
 .proof-author span{font-size:.78rem;color:var(--muted);}
 footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:64px 0 28px;}
 .footer-legal{background:var(--surface);border-radius:var(--r-lg);border:1px solid var(--border);padding:28px 32px;margin-bottom:48px;}
-.footer-legal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.footer-legal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;}
 .legal-item h5{font-size:.68rem;letter-spacing:1.5px;color:var(--gold);margin-bottom:8px;font-weight:700;}
 .legal-item p{font-size:.8rem;color:var(--muted);line-height:1.65;}
 .footer-main{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:44px;}
@@ -358,6 +358,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
       <div class="vip-card fade-in d1"><span class="vip-icon">💳</span><h3>20/80 · ללא מדד</h3><p>חתמו עם 20% בחתימה, 80% עם מסירה. ללא הצמדה לתשומות בנייה. מה שהשוק לא מקבל עוד — אנחנו מקבלים.</p></div>
       <div class="vip-card fade-in d2"><span class="vip-icon">📈</span><h3>מכירה בזמן בנייה</h3><p>זכויות הנכס שלכם ניתנות להעברה בזמן הבנייה. כבדו רווח לפני המסירה — מבלי לחכות למפתחות.</p></div>
       <div class="vip-card fade-in d3"><span class="vip-icon">⚡</span><h3>יתרונות מנוגחים</h3><p>מה שהשגנו — לא תקבלו לבד. נפח הקבוצה יוצר מינוף שאף קונה יחיד לא יכול לשחזר.</p></div>
+      <div class="vip-card fade-in d3"><span class="vip-icon">🤖</span><h3>אופטימיזציה בבינה מלאכותית</h3><p>מודולי הבינה המלאכותית שלנו סורקים באופן רציף תקציבים, לוחות זמנים של יזמים ופרופילי מועמדים כדי להרכיב את קבוצת הרכישה האופטימלית — הפרויקט הנכון, במחיר הנכון, לרוכש הנכון.</p></div>
     </div>
     <div class="vip-cta-row">
       <a href="#application" class="btn btn-gold fade-in">בקש את הגישה שלי ←</a>
@@ -509,6 +510,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
     <div class="footer-legal fade-in">
       <div class="footer-legal-grid">
         <div class="legal-item"><h5>הפרדת כספים</h5><p>אף כסף לא נגבה ישירות על ידי הגוף שלנו. כל הזרימות הפיננסיות עוברות אך ורק דרך חשבונות נאמנות חוקיים (חברת נאמנות) של פרויקטי הנדל"ן, בהתאם לחוק הישראלי.</p></div>
+        <div class="legal-item"><h5>ערבות בנקאית וחוק המכר</h5><p>כל יזם נבחר לצד הבנק המלווה שלו. כל עסקה מתנהלת במסגרת המחייבת של חוק המכר (דירות), תשל"ג-1973: ערבות בנקאית חובה, חשבון נאמנות ייעודי — כל מחלוקת פוטנציאלית מוסדרת בחוק עוד לפני החתימה.</p></div>
         <div class="legal-item"><h5>KYC ופרטיות</h5><p>הנתונים שלכם כפופים לסודיות מקצועית. על פי תקנות AML/KYC בינלאומיות, תהליך אימות קפדני חובה לפני כל היכרות עם יזם.</p></div>
         <div class="legal-item"><h5>צור קשר ומשפטי</h5><p>אריק קדוש — מתווך מקרקעין מורשה (רישיון 3234648) וקבלן רשום (רישיון 42336).<br>מטה: אלי, ישראל<br>שמור למשקיעים מוסמכים.<br><a href="mailto:arick26@gmail.com" style="color:var(--gold)">arick26@gmail.com</a></p></div>
       </div>

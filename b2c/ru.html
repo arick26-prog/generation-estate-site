@@ -104,7 +104,7 @@ nav.scrolled{background:rgba(43,36,32,.96);backdrop-filter:blur(16px);border-bot
 .vip-header p{font-size:1rem;color:var(--text);line-height:1.75;}
 .vip-quote{background:rgba(169,129,47,.06);border-left:3px solid var(--gold);border-radius:0 var(--r) var(--r) 0;padding:24px 28px;font-size:1rem;color:var(--primary);line-height:1.7;font-style:italic;}
 .vip-quote cite{display:block;margin-top:10px;font-size:.82rem;color:var(--gold);font-style:normal;font-weight:600;}
-.vip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;}
+.vip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;}
 .vip-card{background:var(--surface);padding:32px 26px;transition:background .3s;}
 .vip-card:hover{background:var(--surface-2);}
 .vip-icon{font-size:1.8rem;margin-bottom:14px;display:block;}
@@ -183,7 +183,7 @@ nav.scrolled{background:rgba(43,36,32,.96);backdrop-filter:blur(16px);border-bot
 .proof-author span{font-size:.78rem;color:var(--muted);}
 footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:64px 0 28px;}
 .footer-legal{background:var(--surface);border-radius:var(--r-lg);border:1px solid var(--border);padding:28px 32px;margin-bottom:48px;}
-.footer-legal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.footer-legal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;}
 .legal-item h5{font-size:.68rem;letter-spacing:1.5px;color:var(--gold);margin-bottom:8px;font-weight:700;}
 .legal-item p{font-size:.8rem;color:var(--muted);line-height:1.65;}
 .footer-main{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:44px;}
@@ -358,6 +358,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
       <div class="vip-card fade-in d1"><span class="vip-icon">💳</span><h3>20/80 · Без MADAD</h3><p>Подписываете с 20% при подписании, 80% при сдаче. Без индексации на строительные затраты. То, чего рынок больше не получает — мы получаем.</p></div>
       <div class="vip-card fade-in d2"><span class="vip-icon">📈</span><h3>Продажа в период строительства</h3><p>Ваши права на недвижимость переуступаемы в период строительства. Зафиксируйте прибыль до сдачи — не дожидаясь ключей.</p></div>
       <div class="vip-card fade-in d3"><span class="vip-icon">⚡</span><h3>Согласованные преимущества</h3><p>То, что мы добились — вы не получите в одиночку. Объём группы создаёт рычаг, недоступный ни одному индивидуальному покупателю.</p></div>
+      <div class="vip-card fade-in d3"><span class="vip-icon">🤖</span><h3>Оптимизация с помощью ИИ</h3><p>Наши модули искусственного интеллекта постоянно анализируют бюджеты, графики застройщиков и профили кандидатов, чтобы сформировать оптимальную группу покупателей — нужный проект, по правильной цене, для нужного покупателя.</p></div>
     </div>
     <div class="vip-cta-row">
       <a href="#application" class="btn btn-gold fade-in">Запросить доступ →</a>
@@ -509,6 +510,7 @@ footer{background:var(--bg);border-top:1px solid rgba(255,255,255,.06);padding:6
     <div class="footer-legal fade-in">
       <div class="footer-legal-grid">
         <div class="legal-item"><h5>Сегрегация средств</h5><p>Никакие средства не собираются непосредственно нашим юридическим лицом. Все финансовые потоки проходят исключительно через законные счета эскроу (חברת נאמנות) объектов недвижимости, в соответствии с израильским законодательством.</p></div>
+        <div class="legal-item"><h5>Банковская гарантия и Закон о продаже</h5><p>Каждый застройщик отбирается вместе с сопровождающим банком. Каждая сделка регулируется строгими рамками израильского Закона о продаже жилья (חוק המכר (דירות), 1973): обязательная банковская гарантия, отдельный эскроу-счёт — любой потенциальный спор урегулирован законом ещё до подписания.</p></div>
         <div class="legal-item"><h5>KYC и конфиденциальность</h5><p>Ваши данные связаны профессиональной тайной. Согласно международным нормам AML/KYC, строгая процедура верификации обязательна до любого знакомства с застройщиком.</p></div>
         <div class="legal-item"><h5>Контакты и правовая информация</h5><p>Арик Кадош — лицензированный агент по недвижимости (№ 3234648) и зарегистрированный строительный подрядчик (№ 42336).<br>Штаб-квартира: Эли, Израиль<br>Зарезервировано для квалифицированных инвесторов.<br><a href="mailto:arick26@gmail.com" style="color:var(--gold)">arick26@gmail.com</a></p></div>
       </div>
